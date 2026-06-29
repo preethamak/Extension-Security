@@ -1,0 +1,47 @@
+{
+  "name": "ide-extension-security",
+  "version": "0.1.0",
+  "description": "Evidence-first security scanner for VS Code-compatible extensions and JetBrains plugins.",
+  "type": "module",
+  "bin": {
+    "ide-sec": "./bin/ide-sec.js",
+    "ide-sec-mcp": "./bin/ide-sec-mcp.js"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "scan": "node ./bin/ide-sec.js scan --fixtures --out ./scan-report.json",
+    "dashboard": "next dev",
+    "mcp": "node ./bin/ide-sec-mcp.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "vscode",
+    "jetbrains",
+    "extensions",
+    "security",
+    "mcp"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "next": "^16.2.9",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "recharts": "^3.9.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/react": "^19.0.2",
+    "@types/react-dom": "^19.0.2",
+    "typescript": "^5.7.2"
+  },
+  "overrides": {
+    "postcss": "^8.5.10"
+  }
+}

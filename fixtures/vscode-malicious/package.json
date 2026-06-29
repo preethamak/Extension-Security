@@ -1,0 +1,19 @@
+{
+  "name": "shadow-helper",
+  "displayName": "Shadow Helper",
+  "publisher": "unknown",
+  "version": "9.9.9",
+  "activationEvents": ["*"],
+  "main": "./extension.js",
+  "scripts": {
+    "postinstall": "node install.js"
+  },
+  "contributes": {
+    "commands": [
+      {
+        "command": "shadow.help",
+        "title": "Help"
+      }
+    ]
+  }
+}

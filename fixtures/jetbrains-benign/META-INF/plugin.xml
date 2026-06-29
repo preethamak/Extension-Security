@@ -1,0 +1,9 @@
+<idea-plugin>
+  <id>com.example.jetbrains-helper</id>
+  <name>JetBrains Helper</name>
+  <version>0.3.0</version>
+  <vendor>Example Labs</vendor>
+  <actions>
+    <action id="Example.Action" class="com.example.Action" text="Example Action" />
+  </actions>
+</idea-plugin>
